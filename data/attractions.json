@@ -1,0 +1,173 @@
+{
+  "jaipur": {
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "places": [
+      {
+        "name": "City Palace",
+        "area": "Old City",
+        "type": "outdoor",
+        "hours": "9:30 AM - 5:00 PM",
+        "description": "Royal palace complex with courtyards and museums.",
+        "lat": 26.9255,
+        "lon": 75.8236
+      },
+      {
+        "name": "Hawa Mahal",
+        "area": "Old City",
+        "type": "outdoor",
+        "hours": "9:00 AM - 4:30 PM",
+        "description": "Pink sandstone facade with 953 small windows.",
+        "lat": 26.9239,
+        "lon": 75.8267
+      },
+      {
+        "name": "Jantar Mantar",
+        "area": "Old City",
+        "type": "outdoor",
+        "hours": "9:00 AM - 4:30 PM",
+        "description": "UNESCO-listed collection of giant stone astronomical instruments.",
+        "lat": 26.9248,
+        "lon": 75.8246
+      },
+      {
+        "name": "Amber Fort",
+        "area": "Amber",
+        "type": "outdoor",
+        "hours": "8:00 AM - 5:30 PM",
+        "description": "Hilltop fort palace reached by jeep or elephant.",
+        "lat": 26.9855,
+        "lon": 75.8513
+      },
+      {
+        "name": "Nahargarh Fort",
+        "area": "Nahargarh",
+        "type": "outdoor",
+        "hours": "10:00 AM - 10:00 PM",
+        "description": "Hill fort with sunset views over the city.",
+        "lat": 26.9373,
+        "lon": 75.8153
+      },
+      {
+        "name": "Albert Hall Museum",
+        "area": "Central Jaipur",
+        "type": "indoor",
+        "hours": "10:00 AM - 5:00 PM",
+        "description": "Oldest museum in Rajasthan with a rich collection.",
+        "lat": 26.9118,
+        "lon": 75.8195
+      },
+      {
+        "name": "Birla Mandir",
+        "area": "Central Jaipur",
+        "type": "indoor",
+        "hours": "7:00 AM - 12:00 PM, 4:00 PM - 9:00 PM",
+        "description": "White marble temple dedicated to Lakshmi and Narayan.",
+        "lat": 26.8943,
+        "lon": 75.8176
+      }
+    ]
+  },
+  "hyderabad": {
+    "lat": 17.385,
+    "lon": 78.4867,
+    "places": [
+      {
+        "name": "Charminar",
+        "area": "Old City",
+        "type": "outdoor",
+        "hours": "9:00 AM - 5:30 PM",
+        "description": "Iconic 16th-century monument with four minarets.",
+        "lat": 17.3616,
+        "lon": 78.4747
+      },
+      {
+        "name": "Golconda Fort",
+        "area": "Golconda",
+        "type": "outdoor",
+        "hours": "9:00 AM - 5:30 PM",
+        "description": "Hilltop fort famous for its acoustics and sound-and-light show.",
+        "lat": 17.3833,
+        "lon": 78.4011
+      },
+      {
+        "name": "Salar Jung Museum",
+        "area": "Old City",
+        "type": "indoor",
+        "hours": "10:00 AM - 5:00 PM",
+        "description": "One of the largest one-man art collections in the world.",
+        "lat": 17.3713,
+        "lon": 78.4804
+      },
+      {
+        "name": "Hussain Sagar",
+        "area": "Tank Bund",
+        "type": "outdoor",
+        "hours": "Open all day",
+        "description": "Large lake with the Buddha statue at its center.",
+        "lat": 17.4239,
+        "lon": 78.4738
+      },
+      {
+        "name": "Birla Venkateswara Temple",
+        "area": "Khairatabad",
+        "type": "indoor",
+        "hours": "7:00 AM - 12:00 PM, 3:00 PM - 9:00 PM",
+        "description": "Hilltop temple built in white marble.",
+        "lat": 17.4062,
+        "lon": 78.4691
+      }
+    ]
+  },
+  "goa": {
+    "lat": 15.4909,
+    "lon": 73.8278,
+    "places": [
+      {
+        "name": "Basilica of Bom Jesus",
+        "area": "Old Goa",
+        "type": "indoor",
+        "hours": "9:00 AM - 6:30 PM",
+        "description": "UNESCO-listed church that holds the relics of St. Francis Xavier.",
+        "lat": 15.5009,
+        "lon": 73.9116
+      },
+      {
+        "name": "Fort Aguada",
+        "area": "Candolim",
+        "type": "outdoor",
+        "hours": "9:30 AM - 5:30 PM",
+        "description": "17th-century Portuguese fort overlooking the sea.",
+        "lat": 15.492,
+        "lon": 73.7735
+      },
+      {
+        "name": "Anjuna Beach",
+        "area": "North Goa Beaches",
+        "type": "outdoor",
+        "hours": "Open all day",
+        "description": "Beach known for its sunset views and flea market.",
+        "lat": 15.5736,
+        "lon": 73.7414
+      },
+      {
+        "name": "Calangute Beach",
+        "area": "North Goa Beaches",
+        "type": "outdoor",
+        "hours": "Open all day",
+        "description": "Busy beach with shacks, water sports and markets.",
+        "lat": 15.5438,
+        "lon": 73.7553
+      },
+      {
+        "name": "Goa State Museum",
+        "area": "Panaji",
+        "type": "indoor",
+        "hours": "10:00 AM - 5:30 PM",
+        "description": "Museum covering Goa's history, art and culture.",
+        "lat": 15.4993,
+        "lon": 73.827
+      }
+    ]
+  }
+}
